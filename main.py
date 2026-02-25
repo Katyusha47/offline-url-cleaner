@@ -1,6 +1,14 @@
+import os
+import sys
 import customtkinter as ctk
 import pyperclip
 from urllib.parse import urlparse, parse_qsl, urlunparse, urlencode
+
+
+def resource_path(relative: str) -> str:
+    """Resolve asset paths for both dev mode and PyInstaller --onefile bundles."""
+    base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+    return os.path.join(base, relative)
 
 # ==============================================================================
 # TRACKER PARAMETER BLOCKLIST
@@ -107,7 +115,7 @@ class URLCleanerApp(ctk.CTk):
         self.minsize(self.WINDOW_WIDTH, self.WINDOW_HEIGHT)
         self._center_on_screen()
         try:
-            self.iconbitmap("img/reimu.ico")
+            self.iconbitmap(resource_path("img/reimu.ico"))
         except Exception:
             pass
 
