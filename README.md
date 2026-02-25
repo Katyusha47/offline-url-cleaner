@@ -32,6 +32,8 @@ Download `URLCleaner.exe` from the [Releases](../../releases) page and run it di
 **Requirements:** Python 3.10+
 
 ```bash
+git clone https://github.com/Katyusha47/offline-url-cleaner.git
+
 pip install -r requirements.txt
 python main.py
 ```
