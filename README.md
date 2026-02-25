@@ -17,7 +17,7 @@ A lightweight, fully offline Windows desktop app that strips tracking and analyt
 
 ## Screenshots
 
-> _(add screenshot here)_
+![Offline URL Cleaner](img/skrinsut.PNG)
 
 ---
 
